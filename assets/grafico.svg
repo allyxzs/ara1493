@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="460" viewBox="0 0 880 460" role="img" aria-label="Sustainability score per demo mission">
+<rect width="880" height="460" fill="#071410"/>
+<text x="70" y="34" fill="#d1fae5" font-family="system-ui,sans-serif" font-size="21" font-weight="bold">ARA 1493 · Space Sustainability Planner — score per mission</text>
+<text x="70" y="54" fill="#7fb8a4" font-family="system-ui,sans-serif" font-size="13">Fictional demo missions · 2026-12-18 · bar = weighted checklist score (0–100), pale track = points still open</text>
+<g font-family="system-ui,sans-serif">
+<line x1="70" y1="386.0" x2="850" y2="386.0" stroke="#12352a" stroke-width="1"/><text x="60" y="390.0" fill="#7fb8a4" font-size="12" text-anchor="end">0</text>
+<line x1="70" y1="305.5" x2="850" y2="305.5" stroke="#12352a" stroke-width="1"/><text x="60" y="309.5" fill="#7fb8a4" font-size="12" text-anchor="end">25</text>
+<line x1="70" y1="225.0" x2="850" y2="225.0" stroke="#12352a" stroke-width="1"/><text x="60" y="229.0" fill="#7fb8a4" font-size="12" text-anchor="end">50</text>
+<line x1="70" y1="144.5" x2="850" y2="144.5" stroke="#12352a" stroke-width="1"/><text x="60" y="148.5" fill="#7fb8a4" font-size="12" text-anchor="end">75</text>
+<line x1="70" y1="64.0" x2="850" y2="64.0" stroke="#12352a" stroke-width="1"/><text x="60" y="68.0" fill="#7fb8a4" font-size="12" text-anchor="end">100</text>
+<rect x="103.0" y="64.0" width="64.0" height="322.0" rx="8" fill="#0e2a22"/>
+<rect x="103.0" y="73.7" width="64.0" height="312.3" rx="8" fill="#34d399"/>
+<text x="135.0" y="63.7" fill="#d1fae5" font-size="13" font-weight="bold" text-anchor="middle">97</text>
+<text x="135.0" y="410" fill="#c9f2e2" font-size="13" text-anchor="middle">AUR-1</text>
+<text x="135.0" y="430" fill="#6f9c8a" font-size="10.5" text-anchor="middle">Aurora-1 Imaging</text>
+<rect x="233.0" y="64.0" width="64.0" height="322.0" rx="8" fill="#0e2a22"/>
+<rect x="233.0" y="189.6" width="64.0" height="196.4" rx="8" fill="#a3e635"/>
+<text x="265.0" y="179.6" fill="#d1fae5" font-size="13" font-weight="bold" text-anchor="middle">61</text>
+<text x="265.0" y="410" fill="#c9f2e2" font-size="13" text-anchor="middle">VRD-2</text>
+<text x="265.0" y="430" fill="#6f9c8a" font-size="10.5" text-anchor="middle">VerdeSat CubeSat</text>
+<rect x="363.0" y="64.0" width="64.0" height="322.0" rx="8" fill="#0e2a22"/>
+<rect x="363.0" y="202.5" width="64.0" height="183.5" rx="8" fill="#a3e635"/>
+<text x="395.0" y="192.5" fill="#d1fae5" font-size="13" font-weight="bold" text-anchor="middle">57</text>
+<text x="395.0" y="410" fill="#c9f2e2" font-size="13" text-anchor="middle">PLR-3</text>
+<text x="395.0" y="430" fill="#6f9c8a" font-size="10.5" text-anchor="middle">Polar Watch</text>
+<rect x="493.0" y="64.0" width="64.0" height="322.0" rx="8" fill="#0e2a22"/>
+<rect x="493.0" y="302.3" width="64.0" height="83.7" rx="8" fill="#f87171"/>
+<text x="525.0" y="292.3" fill="#d1fae5" font-size="13" font-weight="bold" text-anchor="middle">26</text>
+<text x="525.0" y="410" fill="#c9f2e2" font-size="13" text-anchor="middle">LEG-4</text>
+<text x="525.0" y="430" fill="#6f9c8a" font-size="10.5" text-anchor="middle">Legacy Relay</text>
+<rect x="623.0" y="64.0" width="64.0" height="322.0" rx="8" fill="#0e2a22"/>
+<rect x="623.0" y="196.0" width="64.0" height="190.0" rx="8" fill="#a3e635"/>
+<text x="655.0" y="186.0" fill="#d1fae5" font-size="13" font-weight="bold" text-anchor="middle">59</text>
+<text x="655.0" y="410" fill="#c9f2e2" font-size="13" text-anchor="middle">STU-5</text>
+<text x="655.0" y="430" fill="#6f9c8a" font-size="10.5" text-anchor="middle">Student Cube</text>
+<rect x="753.0" y="64.0" width="64.0" height="322.0" rx="8" fill="#0e2a22"/>
+<rect x="753.0" y="70.4" width="64.0" height="315.6" rx="8" fill="#34d399"/>
+<text x="785.0" y="60.4" fill="#d1fae5" font-size="13" font-weight="bold" text-anchor="middle">98</text>
+<text x="785.0" y="410" fill="#c9f2e2" font-size="13" text-anchor="middle">TUG-6</text>
+<text x="785.0" y="430" fill="#6f9c8a" font-size="10.5" text-anchor="middle">Debris Tug Demo</text>
+</g>
+</svg>
