@@ -1,0 +1,7 @@
+*.ts linguist-language=TypeScript
+bin/ara1493 linguist-language=TypeScript
+*.html linguist-detectable=false
+*.css linguist-detectable=false
+*.js linguist-detectable=false
+tools/*.py linguist-vendored
+assets/*.svg linguist-vendored
